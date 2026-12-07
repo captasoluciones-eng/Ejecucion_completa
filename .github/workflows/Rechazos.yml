@@ -1,4 +1,4 @@
-name: Ejecución Completa BigQuery
+name: Ejecución Rechazos
 on:
   workflow_dispatch:
   schedule:
